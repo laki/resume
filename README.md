@@ -10,6 +10,7 @@ Specialized in Python, SQL, Snowflake, AWS, production data pipelines, cloud dat
 
 ## Resume
 
+- [Read Online (Markdown)](./RESUME.md)
 - [View Resume (PDF)](./Greg_Lakomy_Resume.pdf)
 - [Download Resume (PDF)](https://raw.githubusercontent.com/laki/resume/main/Greg_Lakomy_Resume.pdf)
 
